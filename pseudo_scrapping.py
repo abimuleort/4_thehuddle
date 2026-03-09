@@ -81,4 +81,35 @@ main():
     insertar_en_postgres(libros)       ← cursor + psycopg2
     crear_indices()
     hacer_consultas()
+    
+    
+    
+    
+    
+    
+    for article.product_pod in soup.find_all('article', class_product_pod'):
+
+titulo article.h3.a['title']
+precio article.find('p', class_='price_color').text[1:]
+rating clase article.p['class'][1]
+rating numero rating.get(rating_clase, )
+url_Libro url_base+ article.h3.a["href"]
+autor autores[numero_pagina % Len(autores)]
+categoria soup.find('ul', class="breadcrumb").find_all("Li')[2].a.text.strip()
+conexion_db psycopg2.connect(
+host Localhost'
+port '5432',
+)
+
+database 'Libros',
+user postgres',
+password Admin1234'
+cursor = conexion_db.cursor()
+cursor.execute("INSERT INTO autores (nombre) VALUES (%s) ON CONFLICT (nombre) DO NOTHING RETURNING id", (autor,))
+autor_id = cursor.fetchone() [8] if cursor.rowcount > B else cursor.execute("SELECT id FROM autores WHERE nombre = %s", (autor,)).fetchone()[0]
+cursor.execute("INSERT INTO categorias (nombre) VALUES (%s) ON CONFLICT (nombre) DO NOTHING RETURNING id", (categoria,))
+categoria_id = cursor.fetchone() [8] if cursor.rowcount > 0 else cursor.execute("SELECT id FROM categorias WHERE nombre= %s", (categoria,)).fetchone()[0]
+cursor.execute("""
+INSERT INTO Libros (titulo, precio, rating, categoria_id, url)
+
 '''
