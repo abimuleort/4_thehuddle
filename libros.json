@@ -1,0 +1,452 @@
+[
+    {
+        "titulo": "Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",
+        "precio": "£13.61",
+        "rating": 5,
+        "categoria": "Sequential Art",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/princess-jellyfish-2-in-1-omnibus-vol-01-princess-jellyfish-2-in-1-omnibus-1_920/index.html",
+        "autor": "Mateo Villalba"
+    },
+    {
+        "titulo": "A Light in the Attic",
+        "precio": "£51.77",
+        "rating": 3,
+        "categoria": "Poetry",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "autor": "Charlotte Sinclair"
+    },
+    {
+        "titulo": "In Her Wake",
+        "precio": "£12.84",
+        "rating": 1,
+        "categoria": "Thriller",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/in-her-wake_980/index.html",
+        "autor": "Charlotte Sinclair"
+    },
+    {
+        "titulo": "The Nameless City (The Nameless City #1)",
+        "precio": "£38.16",
+        "rating": 4,
+        "categoria": "Sequential Art",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-nameless-city-the-nameless-city-1_940/index.html",
+        "autor": "Mateo Villalba"
+    },
+    {
+        "titulo": "Slow States of Collapse: Poems",
+        "precio": "£57.31",
+        "rating": 3,
+        "categoria": "Poetry",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+        "autor": "Giulia Conti"
+    },
+    {
+        "titulo": "Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine",
+        "precio": "£57.36",
+        "rating": 5,
+        "categoria": "Science",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/immunity-how-elie-metchnikoff-changed-the-course-of-modern-medicine_900/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "Algorithms to Live By: The Computer Science of Human Decisions",
+        "precio": "£30.81",
+        "rating": 1,
+        "categoria": "Nonfiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/algorithms-to-live-by-the-computer-science-of-human-decisions_880/index.html",
+        "autor": "Alessandro Ricci"
+    },
+    {
+        "titulo": "The Shadow Hero (The Shadow Hero)",
+        "precio": "£33.14",
+        "rating": 1,
+        "categoria": "Sequential Art",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-shadow-hero-the-shadow-hero_860/index.html",
+        "autor": "Giulia Conti"
+    },
+    {
+        "titulo": "The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs.",
+        "precio": "£32.00",
+        "rating": 3,
+        "categoria": "Default",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-bridge-to-consciousness-im-writing-the-bridge-between-science-and-our-old-and-new-beliefs_840/index.html",
+        "autor": "Giulia Conti"
+    },
+    {
+        "titulo": "Modern Romance",
+        "precio": "£28.26",
+        "rating": 5,
+        "categoria": "Add a comment",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/modern-romance_820/index.html",
+        "autor": "Mateo Villalba"
+    },
+    {
+        "titulo": "Dark Notes",
+        "precio": "£19.19",
+        "rating": 5,
+        "categoria": "Erotica",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/dark-notes_800/index.html",
+        "autor": "Charlotte Sinclair"
+    },
+    {
+        "titulo": "Whole Lotta Creativity Going On: 60 Fun and Unusual Exercises to Awaken and Strengthen Your Creativity",
+        "precio": "£38.20",
+        "rating": 4,
+        "categoria": "Nonfiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/whole-lotta-creativity-going-on-60-fun-and-unusual-exercises-to-awaken-and-strengthen-your-creativity_780/index.html",
+        "autor": "Camila Duarte"
+    },
+    {
+        "titulo": "Swell: A Year of Waves",
+        "precio": "£45.58",
+        "rating": 1,
+        "categoria": "Nonfiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/swell-a-year-of-waves_740/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "My Name Is Lucy Barton",
+        "precio": "£41.56",
+        "rating": 1,
+        "categoria": "Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/my-name-is-lucy-barton_720/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "Hold Your Breath (Search and Rescue #1)",
+        "precio": "£28.82",
+        "rating": 1,
+        "categoria": "Romance",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/hold-your-breath-search-and-rescue-1_700/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "Code Name Verity (Code Name Verity #1)",
+        "precio": "£22.13",
+        "rating": 4,
+        "categoria": "Add a comment",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/code-name-verity-code-name-verity-1_680/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "The Power of Habit: Why We Do What We Do in Life and Business",
+        "precio": "£16.88",
+        "rating": 3,
+        "categoria": "Default",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-power-of-habit-why-we-do-what-we-do-in-life-and-business_760/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "All the Light We Cannot See",
+        "precio": "£29.87",
+        "rating": 5,
+        "categoria": "Historical",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/all-the-light-we-cannot-see_660/index.html",
+        "autor": "Giulia Conti"
+    },
+    {
+        "titulo": "The Midnight Watch: A Novel of the Titanic and the Californian",
+        "precio": "£26.20",
+        "rating": 1,
+        "categoria": "Add a comment",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-midnight-watch-a-novel-of-the-titanic-and-the-californian_640/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "Hide Away (Eve Duncan #20)",
+        "precio": "£11.84",
+        "rating": 1,
+        "categoria": "Mystery",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/hide-away-eve-duncan-20_620/index.html",
+        "autor": "Marco Bellini"
+    },
+    {
+        "titulo": "Mothering Sunday",
+        "precio": "£13.34",
+        "rating": 2,
+        "categoria": "Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/mothering-sunday_600/index.html",
+        "autor": "Giulia Conti"
+    },
+    {
+        "titulo": "Without Shame",
+        "precio": "£48.27",
+        "rating": 5,
+        "categoria": "Add a comment",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/without-shame_580/index.html",
+        "autor": "Alessandro Ricci"
+    },
+    {
+        "titulo": "Heaven is for Real: A Little Boy's Astounding Story of His Trip to Heaven and Back",
+        "precio": "£52.86",
+        "rating": 2,
+        "categoria": "Default",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/heaven-is-for-real-a-little-boys-astounding-story-of-his-trip-to-heaven-and-back_520/index.html",
+        "autor": "Alessandro Ricci"
+    },
+    {
+        "titulo": "Roller Girl",
+        "precio": "£14.10",
+        "rating": 5,
+        "categoria": "Sequential Art",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/roller-girl_540/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "Chernobyl 01:23:40: The Incredible True Story of the World's Worst Nuclear Disaster",
+        "precio": "£35.92",
+        "rating": 2,
+        "categoria": "Nonfiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/chernobyl-012340-the-incredible-true-story-of-the-worlds-worst-nuclear-disaster_560/index.html",
+        "autor": "Marco Bellini"
+    },
+    {
+        "titulo": "The Story of Art",
+        "precio": "£41.14",
+        "rating": 4,
+        "categoria": "Art",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-story-of-art_500/index.html",
+        "autor": "Mateo Villalba"
+    },
+    {
+        "titulo": "Nightstruck: A Novel",
+        "precio": "£50.35",
+        "rating": 4,
+        "categoria": "Young Adult",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/nightstruck-a-novel_480/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "Benjamin Franklin: An American Life",
+        "precio": "£48.19",
+        "rating": 3,
+        "categoria": "Biography",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/benjamin-franklin-an-american-life_460/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "The Barefoot Contessa Cookbook",
+        "precio": "£59.92",
+        "rating": 5,
+        "categoria": "Food and Drink",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-barefoot-contessa-cookbook_440/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "World Without End (The Pillars of the Earth #2)",
+        "precio": "£32.97",
+        "rating": 4,
+        "categoria": "Historical Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/world-without-end-the-pillars-of-the-earth-2_420/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "The Dream Thieves (The Raven Cycle #2)",
+        "precio": "£34.50",
+        "rating": 1,
+        "categoria": "Default",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-dream-thieves-the-raven-cycle-2_400/index.html",
+        "autor": "Alessandro Ricci"
+    },
+    {
+        "titulo": "Isla and the Happily Ever After (Anna and the French Kiss #3)",
+        "precio": "£48.13",
+        "rating": 5,
+        "categoria": "Young Adult",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/isla-and-the-happily-ever-after-anna-and-the-french-kiss-3_380/index.html",
+        "autor": "Charlotte Sinclair"
+    },
+    {
+        "titulo": "Alight (The Generations Trilogy #2)",
+        "precio": "£58.59",
+        "rating": 4,
+        "categoria": "Default",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/alight-the-generations-trilogy-2_360/index.html",
+        "autor": "Marco Bellini"
+    },
+    {
+        "titulo": "Shopaholic Ties the Knot (Shopaholic #3)",
+        "precio": "£48.39",
+        "rating": 5,
+        "categoria": "Womens Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/shopaholic-ties-the-knot-shopaholic-3_340/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "Far From True (Promise Falls Trilogy #2)",
+        "precio": "£34.93",
+        "rating": 2,
+        "categoria": "Thriller",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/far-from-true-promise-falls-trilogy-2_320/index.html",
+        "autor": "Charlotte Sinclair"
+    },
+    {
+        "titulo": "Walk the Edge (Thunder Road #2)",
+        "precio": "£32.36",
+        "rating": 3,
+        "categoria": "Young Adult",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/walk-the-edge-thunder-road-2_300/index.html",
+        "autor": "Mateo Villalba"
+    },
+    {
+        "titulo": "The Silkworm (Cormoran Strike #2)",
+        "precio": "£23.05",
+        "rating": 5,
+        "categoria": "Mystery",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-silkworm-cormoran-strike-2_280/index.html",
+        "autor": "Giulia Conti"
+    },
+    {
+        "titulo": "The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
+        "precio": "£33.92",
+        "rating": 3,
+        "categoria": "Business",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-lean-startup-how-todays-entrepreneurs-use-continuous-innovation-to-create-radically-successful-businesses_260/index.html",
+        "autor": "Marco Bellini"
+    },
+    {
+        "titulo": "The Da Vinci Code (Robert Langdon #2)",
+        "precio": "£22.96",
+        "rating": 2,
+        "categoria": "Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-da-vinci-code-robert-langdon-2_240/index.html",
+        "autor": "Marco Bellini"
+    },
+    {
+        "titulo": "Seven Days in the Art World",
+        "precio": "£52.33",
+        "rating": 2,
+        "categoria": "Add a comment",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/seven-days-in-the-art-world_220/index.html",
+        "autor": "Marco Bellini"
+    },
+    {
+        "titulo": "Notes from a Small Island (Notes From a Small Island #1)",
+        "precio": "£40.17",
+        "rating": 1,
+        "categoria": "Nonfiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/notes-from-a-small-island-notes-from-a-small-island-1_200/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "Jurassic Park (Jurassic Park #1)",
+        "precio": "£44.97",
+        "rating": 1,
+        "categoria": "Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/jurassic-park-jurassic-park-1_180/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "Girl in the Blue Coat",
+        "precio": "£46.83",
+        "rating": 2,
+        "categoria": "Historical Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/girl-in-the-blue-coat_160/index.html",
+        "autor": "Ignacio Valderrama"
+    },
+    {
+        "titulo": "Annie on My Mind",
+        "precio": "£36.83",
+        "rating": 5,
+        "categoria": "Young Adult",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/annie-on-my-mind_120/index.html",
+        "autor": "Giulia Conti"
+    },
+    {
+        "titulo": "Civilization and Its Discontents",
+        "precio": "£59.95",
+        "rating": 2,
+        "categoria": "Psychology",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/civilization-and-its-discontents_140/index.html",
+        "autor": "Charlotte Sinclair"
+    },
+    {
+        "titulo": "Fruits Basket, Vol. 2 (Fruits Basket #2)",
+        "precio": "£11.64",
+        "rating": 5,
+        "categoria": "Sequential Art",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/fruits-basket-vol-2-fruits-basket-2_100/index.html",
+        "autor": "Alessandro Ricci"
+    },
+    {
+        "titulo": "The Secret Healer",
+        "precio": "£34.56",
+        "rating": 3,
+        "categoria": "Historical Fiction",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-secret-healer_80/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "The Bhagavad Gita",
+        "precio": "£57.49",
+        "rating": 3,
+        "categoria": "Religion",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/the-bhagavad-gita_60/index.html",
+        "autor": "Isabella Thornton"
+    },
+    {
+        "titulo": "Frankenstein",
+        "precio": "£38.00",
+        "rating": 2,
+        "categoria": "Default",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/frankenstein_20/index.html",
+        "autor": "Mateo Villalba"
+    },
+    {
+        "titulo": "On the Road (Duluoz Legend)",
+        "precio": "£32.36",
+        "rating": 3,
+        "categoria": "Default",
+        "stock": "In stock",
+        "url_libro": "https://books.toscrape.com/catalogue/on-the-road-duluoz-legend_40/index.html",
+        "autor": "Charlotte Sinclair"
+    }
+]
